@@ -1,6 +1,6 @@
 # Multi-Source Health Indicator Harmonization & Equity Analysis: Antenatal Care (ANC4+) Coverage in Nigeria vs. Global Benchmarks (2018–2024)
 
-[![Open In Colab](https://google.com)](PASTE_LINK_HERE)
+[![Open In Colab](https://google.com)](https://colab.research.google.com/github/contactrandyandy/nigeria-anc4-health-informatics-equity-analysis/blob/main/Maternal_Health_%26_Antenatal_Care_(ANC)_Equity_Analysis.ipynb))
 
 ## 1. Project Overview
 This repository presents an end-to-end **Monitoring & Evaluation (M&E)** and **Health Informatics** analytical pipeline evaluating sub-national equity gaps in maternal healthcare utilization across Nigeria alongside international benchmarks.
