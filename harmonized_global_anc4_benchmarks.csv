@@ -1,0 +1,7 @@
+location_name,iso3_code,survey_year,anc4_pct,indicator_code,data_source,gap_vs_nigeria_pp
+Ghana,GHA,2022,88.2,WHO_ANC4_SH.STA.ANV4.ZS,WorldBank_UNICEF_WHO,36.2
+World,WLD,2023,69.1,WHO_ANC4_SH.STA.ANV4.ZS,WorldBank_UNICEF_WHO,17.1
+Kenya,KEN,2022,66.1,WHO_ANC4_SH.STA.ANV4.ZS,WorldBank_UNICEF_WHO,14.1
+Sub-Saharan Africa,SSF,2023,55.4,WHO_ANC4_SH.STA.ANV4.ZS,WorldBank_UNICEF_WHO,3.4
+Nigeria,NGA,2024,52.0,WHO_ANC4_SH.STA.ANV4.ZS,WorldBank_UNICEF_WHO,0.0
+Rwanda,RWA,2020,47.2,WHO_ANC4_SH.STA.ANV4.ZS,WorldBank_UNICEF_WHO,-4.8

@@ -1,0 +1,14 @@
+dimension,category,year_2018,year_2024,indicator_code,data_source,change_2018_2024_pp,priority_flag
+Geopolitical Zone,North Central,59.8,56.4,DHS_RH_ANCN_W_N4P,Nigeria_DHS,-3.4,Moderate / Target Met
+Geopolitical Zone,North East,41.3,43.1,DHS_RH_ANCN_W_N4P,Nigeria_DHS,1.8,HIGH PRIORITY (<50%)
+Geopolitical Zone,North West,41.9,37.8,DHS_RH_ANCN_W_N4P,Nigeria_DHS,-4.1,HIGH PRIORITY (<50%)
+Geopolitical Zone,South East,82.6,85.2,DHS_RH_ANCN_W_N4P,Nigeria_DHS,2.6,Moderate / Target Met
+Geopolitical Zone,South South,69.5,71.0,DHS_RH_ANCN_W_N4P,Nigeria_DHS,1.5,Moderate / Target Met
+Geopolitical Zone,South West,86.7,88.9,DHS_RH_ANCN_W_N4P,Nigeria_DHS,2.2,Moderate / Target Met
+Residence,Urban,74.1,73.5,DHS_RH_ANCN_W_N4P,Nigeria_DHS,-0.6,Moderate / Target Met
+Residence,Rural,45.7,42.6,DHS_RH_ANCN_W_N4P,Nigeria_DHS,-3.1,HIGH PRIORITY (<50%)
+Wealth Quintile,Lowest (Poorest),31.2,27.4,DHS_RH_ANCN_W_N4P,Nigeria_DHS,-3.8,HIGH PRIORITY (<50%)
+Wealth Quintile,Second,44.5,41.8,DHS_RH_ANCN_W_N4P,Nigeria_DHS,-2.7,HIGH PRIORITY (<50%)
+Wealth Quintile,Middle,58.9,56.2,DHS_RH_ANCN_W_N4P,Nigeria_DHS,-2.7,Moderate / Target Met
+Wealth Quintile,Fourth,72.4,71.9,DHS_RH_ANCN_W_N4P,Nigeria_DHS,-0.5,Moderate / Target Met
+Wealth Quintile,Highest (Richest),86.1,87.3,DHS_RH_ANCN_W_N4P,Nigeria_DHS,1.2,Moderate / Target Met
