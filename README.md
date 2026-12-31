@@ -42,11 +42,11 @@ Using standardized global health indicator schemas (`WHO GHO: ANC4` / `DHS: RH_A
 
 ## 5. Repository Structure
 ```text
-├── nigeria_anc4_equity_analysis.ipynb      # Main Google Colab / Jupyter analytical notebook
-├── nigeria_anc4_equity_dashboard.png       # 300-DPI dual-panel benchmark & dumbbell visualization
-├── harmonized_nigeria_anc4_equity.csv      # Cleaned sub-national NDHS equity dataset (2018–2024)
-├── harmonized_global_anc4_benchmarks.csv   # Standardized WHO/UNICEF international benchmark dataset
-└── README.md                               # Executive summary and technical documentation
+├── Maternal_Health_&_Antenatal_Care_(ANC)_Equity_Analysis.ipynb # Main Google Colab / Jupyter analytical notebook
+├── nigeria_anc4_equity_dashboard.png                            # 300-DPI dual-panel benchmark & dumbbell visualization
+├── harmonized_nigeria_anc4_equity.csv                           # Cleaned sub-national NDHS equity dataset (2018–2024)
+├── harmonized_global_anc4_benchmarks.csv                        # Standardized WHO/UNICEF international benchmark dataset
+└── README.md                                                    # Executive summary and technical documentation
 ```
 
 ---
